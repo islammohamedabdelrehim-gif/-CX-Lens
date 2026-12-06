@@ -1,0 +1,6 @@
+{
+  "name": "CX Lens — Multichannel Reporting | Vodafone Egypt",
+  "description": "Flagship Next-Gen enterprise AI workspace for Multichannel Reporting by Vodafone Egypt · CX & Strategic Programs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
